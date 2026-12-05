@@ -1,3 +1,2 @@
-This is the first file in my github journey
-And then for the testing 
-I again updated this
+github file making
+This file used for practicing the Tutorial of the github
